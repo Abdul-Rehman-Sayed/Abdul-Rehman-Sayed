@@ -1,96 +1,27 @@
-## Profile
+# Hi, I'm Abdul Rehman Sayed
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=abdul-rehman-sayed"><img src="https://www.gitskins.com/api/section/hero?username=abdul-rehman-sayed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170243353%3Fu%3Dfd6857a49bcae1316d6d051171f97fa561dbcfb8%26v%3D4" alt="abdul-rehman-sayed hero visual" /></a>
-</p>
+Final-year B.E. (AI & ML) student building full-stack web apps and applied ML projects. I work across the MERN stack (React, Node, Express, MongoDB) and the Python ML stack (PyTorch, scikit-learn, FastAPI, Streamlit).
 
-**Abdul Rehman Sayed** · Frontend or full-stack engineer
+I've shipped 9 projects end-to-end — 5 full-stack web apps and 4 AI/ML apps — most of them deployed and runnable.
 
-## About
+Currently looking for internship and full-time roles in Full Stack, AI/ML or Data Science.
 
-9 shipped projects across MERN + Python ML stack · Final-year AI/ML student · Open to full-time roles and internships
+## Tech Stack
 
-- 🌐 [Website](portfolio.abdulsayed454.workers.dev)
-- 👥 **1** followers · **0** following
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
-## Stack
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)
 
-`Jupyter Notebook` ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `EJS` `PowerShell`
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/streamlit-%23FF4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
 
-## Signals
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-<table>
-<tr><td align="center"><b>23</b><br/><sub>repos</sub></td><td align="center"><b>1</b><br/><sub>stars</sub></td><td align="center"><b>193</b><br/><sub>contributions</sub></td></tr>
-</table>
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 
-## Projects
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-<details>
-<summary><b>AI-Finance-app</b> · TypeScript</summary>
+## Connect
 
-A personal finance tracker: a React Native (Expo) app backed by a Node/Express + MongoDB API. Supports manual and receipt-scanned expense entry, QR peer-to-peer payments, category budgets, and on-device spending analytics.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/Abdul-Rehman-Sayed/AI-Finance-app)
-</details>
-
-<details>
-<summary><b>AI-Real-Time-Gym-Trainer</b> · Python</summary>
-
-A browser-based AI fitness coach that uses your webcam to detect body pose in real time, counts reps and sets for five exercises, checks form, and delivers proactive spoken AI coaching cues as you train.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/Abdul-Rehman-Sayed/AI-Real-Time-Gym-Trainer)
-</details>
-
-<details>
-<summary><b>Groqify</b> · JavaScript</summary>
-
-A full-stack AI chat application built as a ChatGPT-style interface, powered by Meta's Llama 3.3 70B model served through Groq's inference API.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/Abdul-Rehman-Sayed/Groqify)
-</details>
-
-<details>
-<summary><b>VideoMeet</b> · JavaScript</summary>
-
-A real-time, peer-to-peer video conferencing solution with screen sharing and meeting history.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/Abdul-Rehman-Sayed/VideoMeet)
-</details>
-
-<details>
-<summary><b>AI_Attendance</b> · Python</summary>
-
-An AI-powered classroom attendance web app that marks students present from a single class photo (face recognition) or a classroom audio recording (voice identification) — eliminating manual roll calls and buddy-punching.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/Abdul-Rehman-Sayed/AI_Attendance)
-</details>
-
-<details>
-<summary><b>ATS-Resume-Scorer</b> · Jupyter Notebook</summary>
-
-A web app that parses a resume, scores it against ATS (Applicant Tracking System) criteria and an optional job description, and produces a downloadable PDF report.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/Abdul-Rehman-Sayed/ATS-Resume-Scorer)
-</details>
-
-## Highlights
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=abdul-rehman-sayed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170243353%3Fu%3Dfd6857a49bcae1316d6d051171f97fa561dbcfb8%26v%3D4" alt="abdul-rehman-sayed highlights visual" />
-</p>
-
-<p><b>Abdul Rehman Sayed</b> is shipping 23 public projects with 1 stars of proof.</p>
-
-## Activity
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=abdul-rehman-sayed&theme=github-dark" alt="abdul-rehman-sayed contribution activity" />
-</p>
-
-<p align="center"><sub>Abdul Rehman Sayed · <a href="https://www.gitskins.com/readme-generator?template=community-minimal-8niv">minimal</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=abdul-rehman-sayed">GitSkins</a></sub></p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://portfolio.abdulsayed454.workers.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdul-rehman-sayed)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulsayed454@gmail.com)
